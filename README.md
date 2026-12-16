@@ -1,5 +1,11 @@
 # Do Campo Aos Dados: Dashboard Power BI — Copa do Mundo 2026
 
+**English summary.** The Power BI report for my FIFA World Cup 2026 data workshop, kept as a Power BI Project (PBIP) so the report and semantic model are versioned as code. It imports the gold-layer star schema built on Databricks in [oficina-semana-informatica-2026](https://github.com/OtavioMaldaner/oficina-semana-informatica-2026) and has four pages: tournament overview, team profile, advanced metrics (xPts, points recovered from losing positions, lineup stability) and players. All DAX measures live in a dedicated `_Measures` table.
+
+The rest of this README is in Portuguese.
+
+---
+
 Relatório Power BI da oficina "Do Campo Aos Dados", etapa final da jornada dos dados: consome a camada gold preparada no workspace Databricks do repositório irmão [`oficina-semana-informatica-2026`](https://github.com/OtavioMaldaner/oficina-semana-informatica-2026) e transforma dimensões, fatos e views analíticas em um dashboard interativo com identidade visual de transmissão esportiva.
 
 ## Estrutura do repositório
